@@ -1,5 +1,5 @@
 
-# Mac Installation
+# Overview
 
 So Spotify doesn't really give you anyway to know what song you're currently playing... 
 
