@@ -1,6 +1,5 @@
 
-# Overview
-
+# Mac Installation
 So Spotify doesn't really give you anyway to know what song you're currently playing... 
 
 In fact you can see [in this issue](https://github.com/spotify/web-api/issues/12) that tons of people want this feature but they're being incredibly slow to create it.
